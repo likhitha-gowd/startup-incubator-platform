@@ -1,0 +1,81 @@
+.chat-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-item:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.chat-item.active {
+  background: #2563eb;
+}
+
+.chat-title {
+  flex: 1;
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Action area */
+.chat-actions {
+  display: flex;
+  align-items: center;
+}
+
+/* Three dots button */
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.menu-btn:hover {
+  background: rgba(255,255,255,.15);
+}
+
+.chat-menu {
+  position: absolute;
+  right: 10px;
+  top: 40px;
+  width: 150px;
+  background: white;
+  color: black;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+  z-index: 9999;
+}
+
+.chat-menu button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  text-align: left;
+}
+
+.chat-menu button:hover {
+  background: #f3f4f6;
+}
+
+.chat-menu .delete {
+  color: red;
+}

@@ -1,0 +1,45 @@
+.advisor-navbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+.menu-btn{
+  border:none;
+  background:none;
+  cursor:pointer;
+}
+
+.menu-btn:hover{
+  color:#2563eb;
+}
+
+.advisor-title{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:28px;
+  font-weight:700;
+}
+
+.advisor-user{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.avatar{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:#2563eb;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+}
